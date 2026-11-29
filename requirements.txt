@@ -1,0 +1,10 @@
+requests
+pandas
+openpyxl
+boto3
+langgraph
+langchain-core
+langchain-aws
+ddgs
+beautifulsoup4
+markdownify
